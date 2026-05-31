@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书杂志极简排版"
+  short_description: "小红书高级感杂志排版、封面标题与图文结构设计工作流"
+  default_prompt: "Use $xiaohongshu-magazine-layout 为我的小红书笔记生成高级感杂志排版方案。"
